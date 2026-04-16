@@ -1,2 +1,4 @@
 log/
 run/
+.venv/
+.venv-livetalking/

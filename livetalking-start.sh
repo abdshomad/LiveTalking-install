@@ -30,6 +30,10 @@ else
   ARGS=("${DEFAULT_ARGS[@]}")
 fi
 
+if ! livetalking_preflight_runtime_assets "${ARGS[@]}"; then
+  exit 1
+fi
+
 (
   cd "${LIVETALKING_DIR}"
   export PYTHONUNBUFFERED=1
