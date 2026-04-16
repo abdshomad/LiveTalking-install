@@ -1,0 +1,3 @@
+[submodule "LiveTalking"]
+	path = LiveTalking
+	url = https://github.com/abdshomad/LiveTalking
